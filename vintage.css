@@ -1,0 +1,225 @@
+/* ===== NAVBAR ===== */
+.navbar {
+  background-color: white;
+  padding: 1em 2em;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 2em;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li {
+  position: relative;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  font-family: Arial, sans-serif;
+  transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+  color: #ffb700;
+  filter: drop-shadow(0 2px 4px black);
+}
+
+/* ===== DROPDOWN ===== */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 6px;
+  min-width: 160px;
+  z-index: 100;
+  flex-direction: column;
+}
+
+.dropdown-content a {
+  padding: 12px 16px;
+  color: #333;
+  text-decoration: none;
+}
+
+.dropdown-content a:hover {
+  background-color: #ffb700;
+  color: black;
+}
+
+.dropdown:hover .dropdown-content {
+  display: flex;
+}
+
+/* ===== HERO ===== */
+.vintage {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  color: bisque;
+  text-align: center;
+  font-size: 1.5em;
+  padding: 80px 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.vintage::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url(./vintage/vintage-car.jpg) no-repeat center/cover;
+  filter: blur(6px) brightness(0.7);
+  z-index: -1;
+}
+
+.vintage h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+  color: white;
+  text-shadow: 2px 2px 4px gold;
+}
+
+/* ===== CARDS ===== */
+.vintagecards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 30px;
+}
+
+.card {
+  width: 320px;
+  height: 420px;
+  perspective: 1000px;
+}
+
+.inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.card:hover .inner {
+  transform: rotateY(180deg);
+}
+
+.front,
+.back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+  backface-visibility: hidden;
+  text-align: center;
+  overflow: hidden;
+}
+
+.front {
+  background: #fff;
+}
+
+.front img {
+  width: 100%;
+  height: 75%;
+  object-fit: cover;
+}
+
+.front h1 {
+  font-size: 1.2em;
+  color: #222;
+  padding: 10px 0;
+}
+
+.back {
+  background: #1a1a1a;
+  color: white;
+  transform: rotateY(180deg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 15px;
+}
+
+.btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn.red {
+  background: #000;
+  color: #ff4d4d;
+}
+
+.btn.red:hover {
+  background: #ff4d4d;
+  color: black;
+}
+
+.btn.green {
+  background: #000;
+  color: #00ff6a;
+}
+
+.btn.green:hover {
+  background: #00ff6a;
+  color: black;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  display: flex;
+  justify-content: space-around;
+  background-color: black;
+  color: white;
+  padding: 20px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .vintage {
+    font-size: 1.1em;
+    padding: 60px 15px;
+  }
+
+  .vintage h1 {
+    font-size: 2em;
+  }
+
+  .vintagecards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+}

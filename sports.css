@@ -1,0 +1,202 @@
+/* Navbar */
+.navbar {
+  background-color: white;
+  padding: 1em 2em;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 2em;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li {
+  position: relative;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  font-family: Arial, sans-serif;
+  transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+  color: #fffb00;
+  filter: drop-shadow(0 2px 4px rgb(0, 0, 0));
+}
+
+/* Dropdown */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 6px;
+  min-width: 160px;
+  z-index: 100;
+  flex-direction: column;
+}
+
+.dropdown-content a {
+  padding: 12px 16px;
+  color: #333;
+  text-decoration: none;
+}
+
+.dropdown-content a:hover {
+  background-color: #00f80c;
+  color: black;
+}
+
+.dropdown:hover .dropdown-content {
+  display: flex;
+}
+
+/* Sports Section */
+.sports {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: url(./sport/820042-background-Z06-Corvette-Chevrolet-supercar-the.jpg)
+    no-repeat center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  backdrop-filter: brightness(0.9);
+}
+
+.sports h1 {
+  font-size: 3em;
+  text-shadow: 2px 2px 4px black;
+}
+
+.sports p,
+.sports ul {
+  color: #fff;
+  text-shadow: 1px 1px 3px black;
+}
+
+.explore-link {
+  color: #ffe600;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.explore-link:hover {
+  text-decoration: underline;
+}
+
+/* Cards */
+.collection {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 30px;
+}
+
+.car-card {
+  width: 250px;
+  background-color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease-in-out;
+  overflow: hidden;
+  padding: 15px;
+}
+
+.car-card img {
+  width: 100%;
+  height: 160px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.car-card:hover {
+  transform: scale(1.05);
+}
+
+/* Colors for each car */
+.Ferrari {
+  box-shadow: 0 4px 8px red;
+}
+.Lamborghini {
+  box-shadow: 0 4px 8px yellow;
+}
+.Porsche {
+  box-shadow: 0 4px 8px orange;
+}
+.McLaren {
+  box-shadow: 0 4px 8px limegreen;
+}
+.Audi {
+  box-shadow: 0 4px 8px purple;
+}
+
+button {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: white;
+  color: black;
+  transform: scale(1.05);
+}
+
+button a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Footer */
+.footer {
+  display: flex;
+  justify-content: space-around;
+  background-color: #000;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  flex-wrap: wrap;
+}
+
+.footer a {
+  color: #00f8ff;
+  text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .collection {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .car-card {
+    width: 80%;
+  }
+
+  .sports h1 {
+    font-size: 2em;
+  }
+}
